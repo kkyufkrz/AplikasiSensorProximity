@@ -17,18 +17,17 @@ Selain aplikasi Android, proyek ini juga dilengkapi dengan **dashboard berbasis 
 - **Android (Java/Kotlin)**
 - **Sensor Proximity API**
 - **Gradle** (build system)
-- **HTML, CSS, JavaScript** (untuk dashboard sederhana)
-
+- **HTML, CSS, JavaScript** 
 ---
 
 ## 📂 Struktur Proyek
 ```bash
 AplikasiSensorProximity/
-├── app/                 # Source code utama aplikasi Android
-├── gradle/              # Wrapper Gradle
-├── .idea/               # Konfigurasi IDE (Android Studio)
-├── dashboard.html       # Dashboard web untuk monitoring
-├── index.html           # Halaman web utama
+├── app/               
+├── gradle/             
+├── .idea/             
+├── dashboard.html       
+├── index.html         
 ├── .gitignore
 ├── build.gradle
 ├── gradle.properties
